@@ -33,6 +33,12 @@ AI Development Intern (2026.03.09–2026.04.03)
 - **Build** — 검증한 방법을 제품에 연결하고 배포와 운영 흐름까지 구현합니다.
 - **Verify** — 기준선, 골든셋, 회귀 테스트로 효과를 확인합니다.
 
+**Agentic LLM 활용 및 개발 방식**
+
+- **개발 워크플로 자동화** — Claude Code로 Jira 작업 확인부터 PR 작성, 배포까지 반복 절차를 스킬로 만들고, 작업 규칙과 인수인계로 맥락을 유지합니다.
+- **에이전트 개선 체계** — 에이전트의 실험 실패 26건을 원인과 영향으로 분석해 작업 지시와 검증 절차에 반영하고, 보고된 실험 조건과 실제 실행 환경이 일치하는지 확인하는 점검을 추가했습니다.
+- **결과 검증 체계** — 실험 채택 기준을 미리 정해 기준선과 비교하고, 평가 데이터셋과 회귀 테스트를 CI에 연결해 기준 미달 변경을 막습니다.
+
 ## Awards & Activities
 
 - 하나 청년 금융인재 양성 프로젝트 **우수상** (2026)
@@ -60,7 +66,7 @@ AI Development Intern (2026.03.09–2026.04.03)
 <h3>DQA — Design QA Agent</h3>
 <p><sub>개인 프로젝트 (Alpha)</sub></p>
 <p>브라우저 검사 및 판정과 모델의 수정안 생성을 분리했습니다. 격리 사본 재검증과 MCP 연동을 구현했습니다.</p>
-<p><strong>15건 → 31건 해결</strong><br><sub>돌아오길 7개 화면의 결함 44건, 로컬 Qwen3.5 4B로 도구 버전 1회 비교.</sub></p>
+<p><strong>15건 → 31건 해결</strong><br><sub>돌아오길 7개 화면의 결함 44건, 로컬 Qwen3.5 4B로 도구 버전 1회 비교. 실행 시간 207분 → 81분, 회귀 0건.</sub></p>
 <p><code>Playwright</code> <code>MCP</code></p>
 <p><a href="https://github.com/damisoda/design-qa-agent"><img width="54" height="28" src="assets/link-repo.svg" alt="DQA — Design QA Agent repository"></a></p>
 </td>
