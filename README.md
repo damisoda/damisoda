@@ -14,28 +14,28 @@
 ## Selected Work
 
 <p>
-  <img align="left" width="112" height="112" src="assets/our-year-thumbnail.png" alt="올해 우리는 iOS 앱의 실제 잇기 회고 카드 화면">
+  <img align="left" width="104" height="104" src="assets/our-year-thumbnail.png" alt="올해 우리는 iOS 앱의 실제 잇기 회고 카드 화면">
   <strong>Our-year · 올해 우리는</strong><br>
   <sub>Applied ML · Product Engineering</sub><br>
-  서로 다른 사진첩에 남은 함께한 순간을 연결하는 iOS 서비스입니다. 장소 인식 모델 추가 학습·평가, CPU 추론과 서비스 배포를 맡았습니다.<br>
-  <strong>29.1% → 56.0%</strong> · 학습에 쓰지 않은 ETH3D 120–180° 구간 동일 장소 판정 정답률 (기본 MegaLoc 대비).<br>
+  두 사진첩에 남은 같은 순간을 연결하는 iOS 앱입니다. 장소 인식 모델 추가 학습·평가, CPU 추론과 서비스 배포를 맡았습니다.<br>
+  <strong>29.1% → 56.0%</strong> · 학습에 쓰지 않은 ETH3D 120–180° 구간 동일 장소 판정 정답률 (기본 MegaLoc 대비).
   <sub><a href="https://github.com/Rewind-Us/Our-year" title="Our-year repository">Project</a> · <a href="https://apps.apple.com/kr/app/id6845486393">App Store</a></sub><br clear="left">
 </p>
 
 <p>
-  <img align="left" width="112" height="112" src="assets/return-thumbnail.png" alt="돌아오길 수색 구역 개념 일러스트">
+  <img align="left" width="104" height="104" src="assets/return-thumbnail.png" alt="돌아오길 수색 구역 개념 일러스트">
   <strong>돌아오길</strong><br>
   <sub>Applied AI · AI Systems · Team Lead</sub><br>
-  보호자의 생활 정보와 시민 제보를 실종자 수색에 연결하는 AI 시스템입니다. 모델 역할 분리, LoRA 학습·서빙, 평가 오류 발견과 검증 체계 개선을 맡았습니다.<br>
+  보호자의 생활 정보와 시민 제보를 실종자 수색에 연결하는 AI 시스템입니다. 모델 역할 분리, LoRA 학습·서빙, 평가 오류 발견과 검증 체계 개선을 맡았습니다.
   <sub><a href="https://github.com/Donghaeng-AI-ROOKIE/Come-back-home" title="돌아오길 repository">Project</a></sub><br clear="left">
 </p>
 
 <p>
-  <img align="left" width="112" height="112" src="assets/devhive-thumbnail.png" alt="Dev-Hive 지식 그래프 개념 일러스트">
+  <img align="left" width="104" height="104" src="assets/devhive-thumbnail.png" alt="Dev-Hive 지식 그래프 개념 일러스트">
   <strong>Dev-Hive</strong><br>
   <sub>Data Engineering · Knowledge Graph · Team Lead</sub><br>
   다중 출처의 AI 콘텐츠를 구조화하고 학습 경로를 추천하는 서비스입니다.<br>
-  <strong>717 → 534건</strong> · 콘텐츠 902건의 시간순 유입 실험에서 첫 단계 미편입 건수 감소.<br>
+  <strong>717 → 534건</strong> · 콘텐츠 902건의 시간순 유입 실험에서 첫 단계 미편입 건수 감소.
   <sub><a href="https://github.com/damisoda/Dev-Hive" title="Dev-Hive repository">Project</a></sub><br clear="left">
 </p>
 
