@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="80" height="34" viewBox="0 0 80 34">
   <title>Contact</title>
   <rect x=".5" y=".5" width="79" height="33" rx="5" fill="#F7F7F5" stroke="#A3A8AE"/>
-  <text x="9" y="21.5" fill="#282E35" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Contact</text>
-  <path d="M62 20.5l7-7m-6 0h6v6" fill="none" stroke="#282E35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="9" y="21.5" fill="#282E35" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600">Contact</text>
+  <path d="M64 20.5l7-7m-6 0h6v6" fill="none" stroke="#282E35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

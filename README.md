@@ -37,7 +37,7 @@
   <a href="https://github.com/Donghaeng-AI-ROOKIE/Come-back-home"><img align="left" width="96" height="96" src="assets/return-thumbnail.png" alt="돌아오길 저장소 — 합성 시연의 수색 지도 일부"></a>
   <strong>돌아오길</strong><br>
   <sub>Applied AI · AI Systems · Team Lead</sub><br>
-  보호자의 생활 정보와 시민 제보를 실종자 수색에 연결하는 AI 시스템입니다. 모델 역할 분리, LoRA 학습·서빙, 평가 오류 발견과 검증 체계 개선을 맡았습니다.<br>
+  보호자의 생활 정보와 시민 제보를 실종자 수색에 연결하는 AI 시스템입니다. 모델 역할 분리, LoRA 학습·서빙, 평가 오류 발견과 검증 체계 개선을 맡았습니다.
   <sub><a href="https://damisoda.github.io/portfolio.pdf#page=5">Evaluation notes</a></sub><br clear="left">
 </p>
 
@@ -48,7 +48,7 @@
   <strong>Dev-Hive</strong><br>
   <sub>Data Pipeline · Knowledge Graph · Team Lead</sub><br>
   다중 출처의 AI 콘텐츠를 구조화하고 학습 경로를 추천하는 서비스입니다.<br>
-  <strong>717 → 534건</strong> — 콘텐츠 902건 시간순 유입 실험의 첫 단계 미편입 건수 감소.<br>
+  <strong>717 → 534건</strong> — 콘텐츠 902건 시간순 유입 실험의 첫 단계 미편입 건수 감소.
   <sub><a href="https://damisoda.github.io/portfolio.pdf#page=9">Threshold experiment</a></sub><br clear="left">
 </p>
 
