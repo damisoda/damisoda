@@ -7,15 +7,19 @@
 
 **AI와 소프트웨어를 통해 실제 문제를 해결하는 엔지니어입니다.**
 
-미국문화를 공부하며 AI 개발을 시작했습니다. 문제 정의부터 모델 학습, 업무 자동화, 서비스 구현 및 운영까지 경험하며, 적합한 기술을 선택하고 그 효과를 검증합니다.
+미국문화를 공부하며 AI 개발을 시작했습니다. 사용자와 업무의 문제에서 출발해 데이터 파이프라인, 모델, 에이전트를 설계하고 서비스에 적용합니다. 문제 정의부터 배포와 운영까지 경험하며, 실험과 정량 평가로 해결 방법을 검증합니다.
 
-[Portfolio](https://damisoda.github.io/portfolio.pdf) · [Resume](https://damisoda.github.io/resume.pdf) · [Contact](mailto:jodaeheum800@gmail.com)
+<p>
+  <a href="https://damisoda.github.io/portfolio.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img width="82" height="34" alt="Portfolio (PDF)" src="assets/link-portfolio-light.svg"></picture></a>
+  <a href="https://damisoda.github.io/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img width="76" height="34" alt="Resume (PDF)" src="assets/link-resume-light.svg"></picture></a>
+  <a href="mailto:jodaeheum800@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-contact-dark.svg"><img width="80" height="34" alt="Contact by email" src="assets/link-contact-light.svg"></picture></a>
+</p>
 
 ## Selected Work
 
-<a href="https://github.com/Rewind-Us/Our-year"><img width="100%" src="assets/our-year-cover.png" alt="올해 우리는 · Our-year — 연말 회고 앱의 컨셉 일러스트"></a>
+<a href="https://github.com/Rewind-Us/Our-year"><img width="100%" src="assets/our-year-cover.png" alt="올해 우리는 · Our-year 저장소 — 잇기 회고 카드, 이어북, 저장만 했던 올해의 실제 iOS 화면"></a>
 
-**[Our-year · 올해 우리는 ↗](https://github.com/Rewind-Us/Our-year)**
+**Our-year · 올해 우리는**
 
 <sub>Applied ML · Product Engineering · iOS · App Store 출시</sub>
 
@@ -25,31 +29,34 @@
 
 <sub>학습에 쓰지 않은 ETH3D 120–180° 구간 동일 장소 판정 정답률 · 기본 MegaLoc 대비</sub>
 
-[Repository](https://github.com/Rewind-Us/Our-year) · [App Store](https://apps.apple.com/kr/app/id6845486393) · [Model & Evaluation](https://github.com/Rewind-Us/Our-year/tree/main/ml/linking/v1) · [App Screens](https://github.com/Rewind-Us/Our-year/tree/main/docs/images/screenshots)
+<sub><a href="https://github.com/Rewind-Us/Our-year">Repository</a> · <a href="https://apps.apple.com/kr/app/id6845486393">App Store</a></sub>
 
 ---
 
 <p>
-  <a href="https://github.com/Donghaeng-AI-ROOKIE/Come-back-home"><img align="left" width="112" src="assets/return-thumbnail.png" alt="돌아오길 — 수색 구역 개념 일러스트"></a>
-  <strong><a href="https://github.com/Donghaeng-AI-ROOKIE/Come-back-home">돌아오길 ↗</a></strong><br>
+  <a href="https://github.com/Donghaeng-AI-ROOKIE/Come-back-home"><img align="left" width="96" height="96" src="assets/return-thumbnail.png" alt="돌아오길 저장소 — 합성 시연의 수색 지도 일부"></a>
+  <strong>돌아오길</strong><br>
   <sub>Applied AI · AI Systems · Team Lead</sub><br>
-  보호자의 생활 정보와 시민 제보를 실종자 수색에 연결하는 AI 시스템.<br>
-  모델 역할 분리, LoRA 학습·서빙, 평가 오류 발견 및 검증 체계 개선.<br>
-  <a href="https://damisoda.github.io/portfolio.pdf#page=5">Evaluation</a>
-  <br clear="left">
+  보호자의 생활 정보와 시민 제보를 실종자 수색에 연결하는 AI 시스템입니다. 모델 역할 분리, LoRA 학습·서빙, 평가 오류 발견과 검증 체계 개선을 맡았습니다.<br>
+  <sub><a href="https://damisoda.github.io/portfolio.pdf#page=5">Evaluation notes</a></sub><br clear="left">
 </p>
 
 ---
 
 <p>
-  <a href="https://github.com/damisoda/Dev-Hive"><img align="left" width="112" src="assets/devhive-thumbnail.png" alt="Dev-Hive — 지식 그래프 개념 일러스트"></a>
-  <strong><a href="https://github.com/damisoda/Dev-Hive">Dev-Hive ↗</a></strong><br>
+  <a href="https://github.com/damisoda/Dev-Hive"><img align="left" width="96" height="96" src="assets/devhive-thumbnail.png" alt="Dev-Hive 저장소 — 예제 데이터로 로컬 실행한 Next.js 홈 피드"></a>
+  <strong>Dev-Hive</strong><br>
   <sub>Data Pipeline · Knowledge Graph · Team Lead</sub><br>
-  다중 출처의 AI 콘텐츠를 구조화하고 학습 경로를 추천하는 서비스.<br>
+  다중 출처의 AI 콘텐츠를 구조화하고 학습 경로를 추천하는 서비스입니다.<br>
   <strong>717 → 534건</strong> — 콘텐츠 902건 시간순 유입 실험의 첫 단계 미편입 건수 감소.<br>
-  <a href="https://damisoda.github.io/portfolio.pdf#page=9">Experiment</a>
-  <br clear="left">
+  <sub><a href="https://damisoda.github.io/portfolio.pdf#page=9">Threshold experiment</a></sub><br clear="left">
 </p>
+
+<!-- Image sources
+Our-year cover: the original phone renderings in https://github.com/Rewind-Us/Our-year/tree/c65f413ec3b619e1c77441c6a6e47f771834b2a0/docs/images/screenshots (02-linking-recap.jpg, 03-yearbook.jpg, 04-saved-screenshots.jpg), cropped to the device edges and placed on the existing Editorial V2 cover.
+돌아오길: map-only crop from a synthetic demo, https://github.com/Donghaeng-AI-ROOKIE/Come-back-home/blob/1f15433bfd5d3baf5d7736c28bf89395d017216a/docs/assets/service-flow-20261101/search-map.png
+Dev-Hive: home-feed crop from the Next.js frontend, captured locally with repository example data, https://github.com/damisoda/damisoda/blob/d04d66ed8561e4e8bd2b1dd5ea760b5d1db43732/assets/dev-hive-front.png
+-->
 
 ## Projects & Experiments
 
@@ -67,4 +74,4 @@
 
 강의 기반 퀴즈 생성 및 스키마 검증·교정 흐름, Judge0 기반 Python·SQL 답안 실행 검증을 구현했습니다.
 
-[Quiz Generation](https://github.com/LearnCraftOrg/LearnCraft/pull/3) · [Execution-based Grading](https://github.com/LearnCraftOrg/LearnCraft/pull/10)
+<sub><a href="https://github.com/LearnCraftOrg/LearnCraft/pull/3">Quiz Generation</a> · <a href="https://github.com/LearnCraftOrg/LearnCraft/pull/10">Execution-based Grading</a></sub>
