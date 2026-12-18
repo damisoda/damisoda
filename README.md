@@ -109,4 +109,8 @@ AI Development Intern · 2026.03.09–2026.04.03
 
 ## Additional Work
 
-**[ToTTo Table-to-Text Generation](https://github.com/damisoda/ToTTo-project)** · 행·열 관계를 반영한 T5 입력 임베딩과 TAPEX용 표 직렬화 실험.
+- **[Paper-Digest](https://github.com/damisoda/Paper-Digest)** · 논문 수집과 로컬 LLM 요약을 자동화하고, 요약 속 수치를 원문과 대조해 확인되지 않은 값에 경고를 표시.
+- **[LOVELOP](https://github.com/khai-likelion/agent-sim)** · 생성형 에이전트 160명으로 망원동 매장 721곳의 전략 적용 전후 방문 패턴을 비교한 팀 시뮬레이션.
+- **[Paw Patrol Network](https://github.com/koreamax/TECH4GOOD_OH)** · 보도 파손 탐지 해커톤 데모에서 산책 영상에 탐지 결과를 표시하고 알림·신고 흐름을 구현.
+- **[갓생스코어 데모](https://github.com/Geek-Sogang/godscore-demo)** · 긱워커 대안신용평가 프로토타입의 점수 산출 로직과 FastAPI 백엔드 연동을 구현.
+- **[ToTTo Table-to-Text Generation](https://github.com/damisoda/ToTTo-project)** · 행·열 관계를 반영한 T5 입력 임베딩과 TAPEX용 표 직렬화 실험.
