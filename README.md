@@ -41,11 +41,21 @@ AI Development Intern (2026.03.09–2026.04.03)
 
 ## Awards & Activities
 
-- 하나 청년 금융인재 양성 프로젝트 **우수상** (2026)
-- 서강대 INSIGHT 1차 인사이콘 **1위** (2026)
-- 인공지능 루키대회 국내 AI 트랙 **1차 결선 진출** (2026)
+| 연도 | 수상 | 프로젝트와 역할 |
+|---|---|---|
+| 2026 | 하나 청년 금융인재 양성 프로젝트 **우수상** | [커리어 저금통](https://github.com/Geek-Sogang/Career-Piggybank) · 4인 팀 단독 개발자 |
+| 2026 | 서강대 INSIGHT 1차 인사이콘 **1위** | InsightStay · 데이터 전처리와 군집화 담당 |
+| 2026 | 인공지능 루키대회 국내 AI 트랙 **1차 결선 진출** | [돌아오길](https://github.com/Donghaeng-AI-ROOKIE/Come-back-home) · 6인 팀 개발 팀장 |
 
-**활동**<br>서강대 INSIGHT 15기 교육팀에서 군집화 강의, LLM 스터디 개최, 심화 세션 팀장을 맡았습니다. 업스테이지 MABC 2026에 참가했습니다.
+**활동**
+
+- **서강대 INSIGHT 15기 교육팀** (2026.03–현재) — 군집화 세션 강의, LLM 스터디 개최, 심화 세션 2회 팀장. 학회 팀으로 [올해 우리는](https://github.com/Rewind-Us/Our-year)(팀장), [Dev-Hive](https://github.com/damisoda/Dev-Hive)(팀 리드), InsightStay를 진행했습니다.
+- **업스테이지 MABC 2026** 참가
+
+**교육**
+
+- **멋쟁이사자처럼 AI NLP 3기** (2025.12–2026.02) — PyTorch 기반 자연어처리 과정
+- **하나 청년 금융인재 양성 프로젝트** (2026.05–07) — 소프트웨어 집중교육 160시간, KOSA 수료
 
 ## Selected Projects
 
