@@ -17,55 +17,31 @@
 
 ## Experience
 
-### 샤이닝라이언 (LearnCraft)
+**Shining Lion (LearnCraft)**<br>
+<sub>AI Development Intern — Mar–Apr 2026</sub>
 
-**AI Development Intern**<br>
-<sub>2026.03.09–2026.04.03</sub>
+강의 기반 퀴즈 생성 파이프라인을 개발하고, Judge0로 Python과 SQL 답안을 실행해 채점했습니다.
 
-멋쟁이사자처럼 로켓단 19기로 강의 녹음 기반 학습 서비스 개발에 참여했습니다. 난이도별 출제와 JSON 및 Pydantic 검증 실패 시 오류를 반영한 1회 교정을 설계했습니다. Python과 SQL 답안은 Judge0로 실행해 기대 출력과 비교했습니다.
+`LLM` `Pydantic` `Judge0`
 
-[LearnCraft](https://github.com/LearnCraftOrg/LearnCraft) / [출제 및 교정 PR](https://github.com/LearnCraftOrg/LearnCraft/pull/3) / [실행 채점 PR](https://github.com/LearnCraftOrg/LearnCraft/pull/10)
+## Engineering
 
-## Engineering Approach
+**Agentic Development**<br>
+Claude Code 스킬로 Jira 작업 확인부터 PR 작성, 배포, 인수인계까지 반복 절차를 표준화했습니다.
 
-<table role="presentation" width="100%">
-<tbody>
-<tr>
-<td width="50%" valign="top"><strong>DEFINE</strong><br>사용자 문제와 해결 기준을 정합니다.</td>
-<td width="50%" valign="top"><strong>SELECT</strong><br>모델의 해석과 코드의 계산과 판정을 구분합니다.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>BUILD</strong><br>검증한 해법을 제품에 연결하고 배포와 운영까지 구현합니다.</td>
-<td width="50%" valign="top"><strong>VERIFY</strong><br>기준선, 골든셋, 회귀 테스트로 효과를 확인합니다.</td>
-</tr>
-</tbody>
-</table>
+**AI & Software Systems**<br>
+모델의 해석과 결정론적 계산을 분리하고, 문제에 맞는 기술을 선택합니다.
 
-### Agentic Engineering
+**Evaluation & Reliability**<br>
+기준선과 골든셋으로 결과를 비교하고, 회귀 테스트를 CI에 연결해 기준 미달 변경을 막습니다.
 
-- **작업 자동화** — Claude Code 스킬로 Jira 확인, PR 작성, 배포, 인수인계 절차를 표준화했습니다.
-- **검증 체계** — 에이전트의 실험 실패 26건을 분석해 지시를 보완하고, 보고 조건과 실행 환경을 대조하는 점검을 추가했습니다. 채택 기준을 정해 기준선과 비교하고, 평가 데이터셋과 회귀 테스트를 CI에 연결했습니다.
+## Recognition
 
-## Awards & Recognition
+**우수상** — 하나 청년 금융인재 양성 프로젝트<br>
+**1위** — 서강대학교 INSIGHT 1차 인사이콘<br>
+**1차 결선 진출** — 인공지능 루키대회 국내 AI 트랙
 
-<table role="presentation" width="100%">
-<tbody>
-<tr>
-<td width="33%" valign="top">
-<p><strong>우수상</strong></p>
-<p>하나 청년 금융인재<br>양성 프로젝트<br><sub>2026 — 커리어 저금통</sub></p>
-</td>
-<td width="33%" valign="top">
-<p><strong>1위</strong></p>
-<p>서강대학교 INSIGHT<br>1차 인사이콘<br><sub>2026 — InsightStay</sub></p>
-</td>
-<td width="34%" valign="top">
-<p><strong>1차 결선 진출</strong></p>
-<p>인공지능 루키대회<br>국내 AI 트랙<br><sub>2026 — 돌아오길</sub></p>
-</td>
-</tr>
-</tbody>
-</table>
+<sub>2026</sub>
 
 ## Selected Projects
 
