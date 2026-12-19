@@ -9,8 +9,6 @@
 
 미국문화를 공부하며 AI 개발을 시작했습니다. 업무 자동화 도구를 만들고 대규모 데이터를 분석했으며, 모델 학습부터 AI 제품 출시와 운영까지 경험했습니다. 문제에 맞는 기술을 선택하고 기준선과 실제 동작으로 효과를 검증합니다.
 
-서강대학교 미국문화 전공, 인공지능 연계전공
-
 <p>
   <a href="https://damisoda.github.io/portfolio.pdf"><img width="78" height="28" src="assets/link-portfolio.svg" alt="Portfolio (PDF)"></a>
   <a href="https://damisoda.github.io/resume.pdf"><img width="72" height="28" src="assets/link-resume.svg" alt="Resume (PDF)"></a>
@@ -39,23 +37,16 @@ AI Development Intern (2026.03.09–2026.04.03)
 - **에이전트 개선 체계** — 에이전트의 실험 실패 26건을 원인과 영향으로 분석해 작업 지시와 검증 절차에 반영하고, 보고된 실험 조건과 실제 실행 환경이 일치하는지 확인하는 점검을 추가했습니다.
 - **결과 검증 체계** — 실험 채택 기준을 미리 정해 기준선과 비교하고, 평가 데이터셋과 회귀 테스트를 CI에 연결해 기준 미달 변경을 막습니다.
 
-## Awards & Activities
+## Awards
 
-| 연도 | 수상 | 프로젝트와 역할 |
-|---|---|---|
-| 2026 | 하나 청년 금융인재 양성 프로젝트 **우수상** | [커리어 저금통](https://github.com/Geek-Sogang/Career-Piggybank) · 4인 팀 단독 개발자 |
-| 2026 | 서강대 INSIGHT 1차 인사이콘 **1위** | InsightStay · 데이터 전처리와 군집화 담당 |
-| 2026 | 인공지능 루키대회 국내 AI 트랙 **1차 결선 진출** | [돌아오길](https://github.com/Donghaeng-AI-ROOKIE/Come-back-home) · 6인 팀 개발 팀장 |
+**우수상** — 하나 청년 금융인재 양성 프로젝트<br>
+<sub>2026 — 커리어 저금통</sub>
 
-**활동**
+**1위** — 서강대학교 INSIGHT 1차 인사이콘<br>
+<sub>2026 — InsightStay</sub>
 
-- **서강대 INSIGHT 15기 교육팀** (2026.03–현재) — 군집화 세션 강의, LLM 스터디 개최, 심화 세션 2회 팀장. 학회 팀으로 [올해 우리는](https://github.com/Rewind-Us/Our-year)(팀장), [Dev-Hive](https://github.com/damisoda/Dev-Hive)(팀 리드), InsightStay를 진행했습니다.
-- **업스테이지 MABC 2026** 참가
-
-**교육**
-
-- **멋쟁이사자처럼 AI NLP 3기** (2025.12–2026.02) — PyTorch 기반 자연어처리 과정
-- **하나 청년 금융인재 양성 프로젝트** (2026.05–07) — 소프트웨어 집중교육 160시간, KOSA 수료
+**1차 결선 진출** — 인공지능 루키대회 국내 AI 트랙<br>
+<sub>2026 — 돌아오길</sub>
 
 ## Selected Projects
 
@@ -130,3 +121,16 @@ AI Development Intern (2026.03.09–2026.04.03)
 - **[Paw Patrol Network](https://github.com/koreamax/TECH4GOOD_OH)** — 보도 파손 탐지 해커톤 데모에서 산책 영상에 탐지 결과를 표시하고 알림과 신고 흐름을 구현.
 - **[갓생스코어 데모](https://github.com/Geek-Sogang/godscore-demo)** — 긱워커 대안신용평가 프로토타입의 점수 산출 로직과 FastAPI 백엔드 연동을 구현.
 - **[ToTTo Table-to-Text Generation](https://github.com/damisoda/ToTTo-project)** — 행과 열의 관계를 반영한 T5 입력 임베딩과 TAPEX용 표 직렬화 실험.
+
+## Education & Activities
+
+- **서강대학교** — 미국문화 전공 / 인공지능 연계전공<br>
+  <sub>2022.03–2028.02 (졸업 예정)</sub>
+- **서강대학교 INSIGHT 15기 교육팀**<br>
+  <sub>2026.03–현재</sub>
+- **멋쟁이사자처럼 AI NLP 3기**<br>
+  <sub>2025.12–2026.02</sub>
+- **하나 청년 금융인재 양성 프로젝트**<br>
+  <sub>2026.05–2026.07</sub>
+- **업스테이지 MABC** 참가<br>
+  <sub>2026</sub>
