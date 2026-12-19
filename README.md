@@ -19,7 +19,8 @@
 
 ### 샤이닝라이언 (LearnCraft)
 
-**AI Development Intern** <sub>2026.03.09–2026.04.03</sub>
+**AI Development Intern**<br>
+<sub>2026.03.09–2026.04.03</sub>
 
 멋쟁이사자처럼 로켓단 19기로 강의 녹음 기반 학습 서비스 개발에 참여했습니다. 난이도별 출제와 JSON 및 Pydantic 검증 실패 시 오류를 반영한 1회 교정을 설계했습니다. Python과 SQL 답안은 Judge0로 실행해 기대 출력과 비교했습니다.
 
@@ -30,11 +31,11 @@
 <table role="presentation" width="100%">
 <tbody>
 <tr>
-<td width="50%" valign="top"><strong>DEFINE</strong><br>사용자가 겪는 문제와 해결 여부를 판단할 기준을 정합니다.</td>
-<td width="50%" valign="top"><strong>SELECT</strong><br>모델이 해석할 일과 코드가 계산하고 판정할 일을 구분합니다.</td>
+<td width="50%" valign="top"><strong>DEFINE</strong><br>사용자 문제와 해결 기준을 정합니다.</td>
+<td width="50%" valign="top"><strong>SELECT</strong><br>모델의 해석과 코드의 계산과 판정을 구분합니다.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>BUILD</strong><br>검증한 방법을 제품에 연결하고 배포와 운영 흐름까지 구현합니다.</td>
+<td width="50%" valign="top"><strong>BUILD</strong><br>검증한 해법을 제품에 연결하고 배포와 운영까지 구현합니다.</td>
 <td width="50%" valign="top"><strong>VERIFY</strong><br>기준선, 골든셋, 회귀 테스트로 효과를 확인합니다.</td>
 </tr>
 </tbody>
@@ -52,15 +53,15 @@
 <tr>
 <td width="33%" valign="top">
 <p><strong>우수상</strong></p>
-<p>하나 청년 금융인재 양성 프로젝트<br><sub>2026 — 커리어 저금통</sub></p>
+<p>하나 청년 금융인재<br>양성 프로젝트<br><sub>2026 — 커리어 저금통</sub></p>
 </td>
 <td width="33%" valign="top">
 <p><strong>1위</strong></p>
-<p>서강대학교 INSIGHT 1차 인사이콘<br><sub>2026 — InsightStay</sub></p>
+<p>서강대학교 INSIGHT<br>1차 인사이콘<br><sub>2026 — InsightStay</sub></p>
 </td>
 <td width="34%" valign="top">
 <p><strong>1차 결선 진출</strong></p>
-<p>인공지능 루키대회 국내 AI 트랙<br><sub>2026 — 돌아오길</sub></p>
+<p>인공지능 루키대회<br>국내 AI 트랙<br><sub>2026 — 돌아오길</sub></p>
 </td>
 </tr>
 </tbody>
