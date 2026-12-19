@@ -17,8 +17,9 @@
 
 ## Experience
 
-**샤이닝라이언 (LearnCraft)**<br>
-AI Development Intern (2026.03.09–2026.04.03)
+### 샤이닝라이언 (LearnCraft)
+
+**AI Development Intern** <sub>2026.03.09–2026.04.03</sub>
 
 멋쟁이사자처럼 로켓단 19기로 강의 녹음 기반 학습 서비스 개발에 참여했습니다. 난이도별 출제와 JSON 및 Pydantic 검증 실패 시 오류를 반영한 1회 교정을 설계했습니다. Python과 SQL 답안은 Judge0로 실행해 기대 출력과 비교했습니다.
 
@@ -26,27 +27,44 @@ AI Development Intern (2026.03.09–2026.04.03)
 
 ## Engineering Approach
 
-- **Define** — 사용자가 겪는 문제와 해결 여부를 판단할 기준을 정합니다.
-- **Select** — 모델이 해석할 일과 코드가 계산하고 판정할 일을 구분합니다.
-- **Build** — 검증한 방법을 제품에 연결하고 배포와 운영 흐름까지 구현합니다.
-- **Verify** — 기준선, 골든셋, 회귀 테스트로 효과를 확인합니다.
+<table role="presentation" width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top"><strong>DEFINE</strong><br>사용자가 겪는 문제와 해결 여부를 판단할 기준을 정합니다.</td>
+<td width="50%" valign="top"><strong>SELECT</strong><br>모델이 해석할 일과 코드가 계산하고 판정할 일을 구분합니다.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>BUILD</strong><br>검증한 방법을 제품에 연결하고 배포와 운영 흐름까지 구현합니다.</td>
+<td width="50%" valign="top"><strong>VERIFY</strong><br>기준선, 골든셋, 회귀 테스트로 효과를 확인합니다.</td>
+</tr>
+</tbody>
+</table>
 
-**Agentic LLM 활용 및 개발 방식**
+### Agentic Engineering
 
-- **개발 워크플로 자동화** — Claude Code로 Jira 작업 확인부터 PR 작성, 배포까지 반복 절차를 스킬로 만들고, 작업 규칙과 인수인계로 맥락을 유지합니다.
-- **에이전트 개선 체계** — 에이전트의 실험 실패 26건을 원인과 영향으로 분석해 작업 지시와 검증 절차에 반영하고, 보고된 실험 조건과 실제 실행 환경이 일치하는지 확인하는 점검을 추가했습니다.
-- **결과 검증 체계** — 실험 채택 기준을 미리 정해 기준선과 비교하고, 평가 데이터셋과 회귀 테스트를 CI에 연결해 기준 미달 변경을 막습니다.
+- **작업 자동화** — Claude Code 스킬로 Jira 확인, PR 작성, 배포, 인수인계 절차를 표준화했습니다.
+- **검증 체계** — 에이전트의 실험 실패 26건을 분석해 지시를 보완하고, 보고 조건과 실행 환경을 대조하는 점검을 추가했습니다. 채택 기준을 정해 기준선과 비교하고, 평가 데이터셋과 회귀 테스트를 CI에 연결했습니다.
 
-## Awards
+## Awards & Recognition
 
-**우수상** — 하나 청년 금융인재 양성 프로젝트<br>
-<sub>2026 — 커리어 저금통</sub>
-
-**1위** — 서강대학교 INSIGHT 1차 인사이콘<br>
-<sub>2026 — InsightStay</sub>
-
-**1차 결선 진출** — 인공지능 루키대회 국내 AI 트랙<br>
-<sub>2026 — 돌아오길</sub>
+<table role="presentation" width="100%">
+<tbody>
+<tr>
+<td width="33%" valign="top">
+<p><strong>우수상</strong></p>
+<p>하나 청년 금융인재 양성 프로젝트<br><sub>2026 — 커리어 저금통</sub></p>
+</td>
+<td width="33%" valign="top">
+<p><strong>1위</strong></p>
+<p>서강대학교 INSIGHT 1차 인사이콘<br><sub>2026 — InsightStay</sub></p>
+</td>
+<td width="34%" valign="top">
+<p><strong>1차 결선 진출</strong></p>
+<p>인공지능 루키대회 국내 AI 트랙<br><sub>2026 — 돌아오길</sub></p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Selected Projects
 
